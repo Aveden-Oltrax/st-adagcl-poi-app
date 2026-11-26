@@ -2,7 +2,7 @@
 
 A Streamlit web application that recommends the next points of interest (POIs) a user is likely to visit, based on their past check-ins and the time of day. It serves the embeddings of **ST-AdaGCL-lite**, an adaptive graph contrastive model with time-slot context, trained on the Gowalla check-in dataset.
 
-This app is part of the M.E. (Data Science) dissertation *Adaptive Graph Contrastive Representation Learning for Spatiotemporal-Aware Next Point-of-Interest Recommendation* (Department of Computer Engineering, AIT Pune). The model is trained and evaluated in the companion experiment repository (`adagcl-exp`).
+This app is part of the M.E. (Data Science) dissertation *Adaptive Graph Contrastive Representation Learning for Spatiotemporal-Aware Next Point-of-Interest Recommendation* (Department of Computer Engineering, AIT Pune). The model is trained and evaluated in the companion experiment repository [st-adagcl-poi](https://github.com/Aveden-Oltrax/st-adagcl-poi).
 
 ## Features
 - Top-5 recommendations for any of the 29,858 Gowalla users, excluding places the user has already visited
