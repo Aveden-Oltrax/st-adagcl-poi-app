@@ -1,0 +1,9 @@
+{
+  "dataset": "gowalla",
+  "model": "st_adagcl",
+  "seed": 0,
+  "users": 29858,
+  "pois": 40988,
+  "dim": 64,
+  "history_checkins": 910636
+}
